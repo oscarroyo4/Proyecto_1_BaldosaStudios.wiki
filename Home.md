@@ -1,4 +1,4 @@
-# Baldosa Studio Project 1: Fatal Fury
+# Baldosa Studios Project 1: Fatal Fury
 
 > ![](https://upload.wikimedia.org/wikipedia/en/b/b1/Fatalfurylogo.png)
 > 
