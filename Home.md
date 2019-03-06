@@ -18,7 +18,7 @@ Synopsis: the player chooses a character to play a fight tournament called King 
 
 * Carlos de Yzaguirre
  
-  * Github account: 
+  * Github account: [CarlosDYZAB](https://github.com/CarlosDYZAB/)
 
 * Pau Raurell
 
