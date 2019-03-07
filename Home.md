@@ -22,7 +22,7 @@ Synopsis: the player chooses a character to play a fight tournament called King 
 
 * Pau Raurell
 
-  * Github account:
+  * Github account: [pauraurell](https://github.com/pauraurell)
 
 * Oscar Royo
 
