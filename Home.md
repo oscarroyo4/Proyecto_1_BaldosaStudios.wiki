@@ -28,6 +28,7 @@ Synopsis: the player chooses a character to play a fight tournament called King 
 
   * Github account:
 
+(falta foto de grup)
 
 # Index
 
