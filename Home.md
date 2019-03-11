@@ -14,7 +14,7 @@ Synopsis: the player chooses a character to play a fight tournament called King 
 
 * Victor Bosch
 
-  * Github account:
+  * Github account: [victorbr2](https://github.com/victorbr2/)
 
 * Carlos de Yzaguirre
  
