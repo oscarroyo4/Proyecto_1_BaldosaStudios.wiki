@@ -1,3 +1,3 @@
-# Genere #
-## Similar games ##
-## Market positioning ##
+# Genere 
+## Similar games
+## Market positioning
