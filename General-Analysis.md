@@ -1,1 +1,3 @@
-# General Analysis
+# Genere #
+## Similar games ##
+## Market positioning ##
