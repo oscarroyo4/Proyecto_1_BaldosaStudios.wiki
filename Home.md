@@ -3,10 +3,12 @@
 > ![](https://upload.wikimedia.org/wikipedia/en/b/b1/Fatalfurylogo.png)
 > 
 > _Logo of the game_
-
+<p style='text-align: justify;'>
 Fatal Fury is a 2D fighting game developed by SNK released on the Neo-Geo in 1991, on the SNES in 1992 and on the Mega Drive/Genesis in 1993. Also, this game was included in SNK Arcade Classics Vol.1, released for the PS2, PSP and Wii.
-
+</p>
+<p style='text-align: justify;'>
 Synopsis: the player chooses a character to play a fight tournament called King of Fighters. The player fights against CPU controlled fighters to reach the finale against the final boss, Geese Howard, the man who killed the main character's father. This game also includes a "two players" mode.
+</p>
  
 >![](https://www.justpushstart.com/wp-content/uploads/2011/01/neogeo_fatal_fury.jpg) ![](https://www.justpushstart.com/wp-content/uploads/2011/01/fatal-fury2_1.jpg)
 
