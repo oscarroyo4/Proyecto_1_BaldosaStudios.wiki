@@ -1,4 +1,4 @@
-These are the links we have used to collect the necessary information to make the wiki:
+These are the links we have used to collect the necessary information to make the wiki.
 
 # References
 
