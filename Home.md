@@ -41,10 +41,10 @@ Synopsis: the player chooses a character to play a fight tournament called King 
 
 2. [Design](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design)
 
-3. UI
+3. [UI](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/UI)
 
-4. Audio
+4. [Audio](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Audio)
 
-5. Art
+5. [Art](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Art)
 
 6. [External links](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/External-links)
