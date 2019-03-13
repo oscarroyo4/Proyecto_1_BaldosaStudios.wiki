@@ -11,7 +11,7 @@ Synopsis: the player chooses a character to play a fight tournament called King 
 
  
 >![](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/img%202.jpg?raw=true) 
->![](https://www.justpushstart.com/wp-content/uploads/2011/01/fatal-fury2_1.jpg)
+>![](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/img%203.jpg?raw=true)
 > 
 > _In game captures_
 
