@@ -10,7 +10,7 @@ Fatal Fury is a 2D fighting game developed by SNK released on the Neo-Geo in 199
 Synopsis: the player chooses a character to play a fight tournament called King of Fighters. The player fights against CPU controlled fighters to reach the finale against the final boss, Geese Howard, the man who killed the main character's father. This game also includes a "two players" mode.
 
  
->![](https://www.justpushstart.com/wp-content/uploads/2011/01/neogeo_fatal_fury.jpg) 
+>![](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/img%202.jpg?raw=true) 
 >![](https://www.justpushstart.com/wp-content/uploads/2011/01/fatal-fury2_1.jpg)
 > 
 > _In game captures_
