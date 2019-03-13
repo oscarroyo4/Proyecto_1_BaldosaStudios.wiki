@@ -13,3 +13,7 @@ These are the links we have used to collect the necessary information to make th
 * [Fatal Fury control guide](http://www.arcade-fighter.com/af/guias/fatal-fury-king-of-fighters.php)
 
 * [Fatal Fury tech info](http://www.progettoemma.net/gioco.php?game=fatfury1)
+
+###  Extraction of hitboxes
+
+* [Hitbox info and extraction](https://github.com/TASVideos/mame-rr/wiki)
