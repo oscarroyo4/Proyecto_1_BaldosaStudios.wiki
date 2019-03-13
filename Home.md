@@ -31,7 +31,7 @@ Synopsis: the player chooses a character to play a fight tournament called King 
 
 * Oscar Royo
 
-  * Github account:
+  * Github account: [oscarroyo4](https://github.com/oscarroyo4)
 
 (falta foto de grup)
 
