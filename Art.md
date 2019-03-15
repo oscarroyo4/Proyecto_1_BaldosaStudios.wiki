@@ -6,6 +6,7 @@ Fatal Fury's graphic apperance is very similar to the same genere games from tha
 
 # Sprites
 
+![Hwa jai sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai.png?raw=true)
 
 # Level Art
 
