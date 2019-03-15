@@ -2,7 +2,7 @@
 
 In Fatal Fury we have three main characters (the only three playable characters), these are the three martial arts fighters, Terry, Andy and Joe. Terry and Andy's father (Jeff Bogard) was murdered by the crime boss Geese Howard ten years ago from the game beginning, so the objective of Terry, Andy, and their friend Joe Higashi is to get their revenge on Geese for Jeff's death.
 
-To accomplish that task they decide to enter a martial arts tournament known as "King of Fighters", located in the fictional city South Town in America and sponsored by the crime boss Geese Howard, the man who killed Terry and Andy's father. In conclusion, the Fatal Fury story sums up in three martial artists that joined a tournament to kill the murderer of their father and avenge him.
+To accomplish that task they decide to enter a martial arts tournament known as "King of Fighters", located in the fictional city South Town in America and sponsored by the crime boss Geese Howard, the man who killed Terry and Andy's father. In conclusion, the Fatal Fury story sums up, in three martial artists that joined a tournament to kill the murderer of their father and avenge him.
 
 # Analysis of each level
 ![andy bogard](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/hitboxes.png?raw=true)
