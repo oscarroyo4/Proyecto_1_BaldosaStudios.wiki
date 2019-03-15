@@ -2,7 +2,7 @@
 
 > ![](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/img%201.png?raw=true) <img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BaldosaStudios_Icono.png" width="200" height="200">
 >
-> _Logo of the game         &nbsp;     Logo of the studio_
+> _Logo of the game &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Logo of the studio_
 
 Fatal Fury is a 2D fighting game developed by SNK released on the Neo-Geo in 1991, on the SNES in 1992 and on the Mega Drive/Genesis in 1993. Also, this game was included in SNK Arcade Classics Vol.1, released for the PS2, PSP and Wii.
 
