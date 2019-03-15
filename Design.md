@@ -5,7 +5,7 @@ In Fatal Fury we have three main charcters (the only three playable characters),
 To acomplish that task they decide to enter a martial arts tournament known as "King of Fighters", located in the fictional city South Town in America and sponsored by the crime boss Geese Howard, the man who killed Terry and Andy's father. In conclusion, the Fatal Fury story summs up in three martial artists that joined a tournament to kill the murderer of their father.
 
 # Analysis of each level:
-
+![andy bogard](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/hitboxes.png?raw=true)
 
 # Gameplay:
 
