@@ -4,3 +4,4 @@ Fatal Fury's graphic apperance is very similar to the same genere games from tha
 <div>
     <p style="float: right;"> <img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Garou-earlyconcepts.jpg" width="310" height="300"></p>
 
+
