@@ -20,7 +20,7 @@ Fatal Fury was first released in the arcades in 1991, but a few months later was
 
 ## Hardware
 
-
+# History of the game 
 
 
 
