@@ -1,7 +1,6 @@
 # Baldosa Studios Project 1: Fatal Fury
 
-> ![](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/img%201.png?raw=true)
-<img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BaldosaStudios_Icono.png" width="100" height="100">
+> ![](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/img%201.png?raw=true) <img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BaldosaStudios_Icono.png" width="100" height="100">
 >
 > _Logo of the game_
 
