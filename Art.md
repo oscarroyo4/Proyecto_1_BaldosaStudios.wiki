@@ -8,8 +8,7 @@ Fatal Fury's graphic appearance is very similar to the same genre games from tha
 Here we can see all the sprites of each character of the game, first the three playable and main characters, and then the enemies to fight.
 ![Hwa jai sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai.png?raw=true)
 ![Richard Meyer sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer.png?raw=true)
-![Michael Max sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/michaelMax_SpriteSheet.png)
+![Michael Max sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/michaelMax_SpriteSheet.png?)
 
 # Level Art
-
 
