@@ -6,6 +6,7 @@ Fatal Fury's graphic appearance is very similar to the same genre games from tha
 
 # Sprites
 Here we can see all the sprites of each character of the game, first the three playable and main characters, and then the enemies to fight.
+### Andy Bogard sprite sheet
 
 ### Hwa jai sprite sheet
 ![Hwa jai sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai.png?raw=true)
