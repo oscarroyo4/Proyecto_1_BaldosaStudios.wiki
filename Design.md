@@ -10,3 +10,7 @@ To acomplish that task they decide to enter a martial arts tournament known as "
 # Gameplay:
 
 The gameplay mechanics are just like all the other fighting games: The player fights against their opponent in best two-out-of-three matches. In Fatal Fury there are three atack buttons: punch, kick and throw, but then each of the playable characters (Terry, Andy and Joe) has special and unique techniques that can be done by inputting specific commands combinating with the joystick and buttons.
+
+There are stages in the game featuring two-lane battles, that means that the players can change between the background row and the foreground row.
+
+After every second match and before the third round in the single player mode, the player will play a mini-game that consists in an arm wrestling match against a machine. In order to win this mini-game, the player has to tap the A button constantly and rapidly.
