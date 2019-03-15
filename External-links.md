@@ -16,6 +16,6 @@ These are the links we have used to collect the necessary information to make th
 
 ###  Extraction of hitboxes
 
-* [Hitbox info and extraction](https://github.com/TASVideos/mame-rr/wiki/Hitboxes)
+* [Hitbox info and extraction of them](https://github.com/TASVideos/mame-rr/wiki/Hitboxes)
 
 * [Emulator for resources](http://tasvideos.org/EmulatorResources/Fbarr.html)
