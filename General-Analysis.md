@@ -16,9 +16,17 @@ So SNK started to develop the Fatal fury franchise alongside Capcom that release
 
 # Technical profile
 
-Fatal Fury was first released in the arcades in 1991, but a few months later was released on the Neo-Geo video game console. Our technical profile is going to be based on the Neo-Geo console, although they have similarities between them.
+Fatal Fury was first released in the arcades in 1991, but a few months later was released on the Neo-Geo video game console. Our technical profile is going to be based on the Neo-Geo console, although they almost use the same hardware between them.
 
 ## Hardware
+
+
+Main CPU: 68000 (@12 Mhz) 
+
+Sound CPU: Z80 (@4 Mhz) 
+
+Sound Chips: YM2610 (@8 Mhz) 
+
 
 # History of the game 
 
