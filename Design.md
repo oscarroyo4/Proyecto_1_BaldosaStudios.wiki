@@ -9,6 +9,11 @@ To accomplish that task they decide to enter a martial arts tournament known as 
 > 
 > _Andy Bogard's hitbox_
 
+>![Terry Bogard](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hitbox_Terry.png?raw=true)
+>
+>_Terry Bogard's hitbox_
+
+
 > ![Joe Higashi](https://raw.githubusercontent.com/oscarroyo4/Proyecto_1_BaldosaStudios/picts-wiki/Hitbox_Joe_Higashi.png)
 > 
 > _Joe Higashi's hitbox_ 
