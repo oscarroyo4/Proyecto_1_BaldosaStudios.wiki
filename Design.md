@@ -34,6 +34,6 @@ There are stages in the game featuring two-lane battles, that means that the pla
 
 After every second match and before the third round in the single player mode, the player will play a mini-game that consists in an arm wrestling match against a machine. In order to win this mini-game, the player has to tap the A button constantly and rapidly.
 
-
+>![Arm wrestle minigame](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Armwrestle%20mingame.png?raw=true)
 > 
 > _Arm wrestle minigame_
