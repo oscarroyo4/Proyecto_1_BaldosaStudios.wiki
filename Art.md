@@ -19,6 +19,7 @@ Here we can see all the sprites of each character of the game, first the three p
 ### Joe Higashi sprite sheet
 
 ![Joe Higashi sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites%20joe%20higashi.png?raw=true)
+![Joe Higashi specials](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Joe%20higashi%20specials.png?raw=true)
 
 ### Hwa jai sprite sheet
 
