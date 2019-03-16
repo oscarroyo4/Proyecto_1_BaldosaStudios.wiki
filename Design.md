@@ -23,7 +23,7 @@ To accomplish that task they decide to enter a martial arts tournament known as 
 > Enemy Characters
 >
 
-> ![Duck King](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/hitboxes.png?raw=true)
+> ![Duck King](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hitbox_DuckKing.png?raw=true)
 > 
 > _Duck King's hitbox_
 # Gameplay
