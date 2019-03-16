@@ -16,7 +16,7 @@ Synopsis: the player chooses a character to play a fight tournament called King 
 > _In game captures_
 
 # Team members
-
+> ![](https://raw.githubusercontent.com/oscarroyo4/Proyecto_1_BaldosaStudios/picts-wiki/IMG20190315120333.jpg)
 * Victor Bosch
 
   * Github account: [victorbr2](https://github.com/victorbr2/)
