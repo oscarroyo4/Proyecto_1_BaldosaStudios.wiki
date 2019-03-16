@@ -38,4 +38,11 @@ Here we can see all the sprites of each character of the game, first the three p
 
 ![Duck King sprites](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Duck%20King.png?raw=true)
 
+### Billy Kane sprite sheet
+
+![Billy Kane 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane1.png?raw=true)
+
+![Billy Kane 2nd sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane2.png?raw=true)
+
+
 # Level Art
