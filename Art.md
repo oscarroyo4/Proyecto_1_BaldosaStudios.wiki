@@ -6,19 +6,27 @@ Fatal Fury's graphic appearance is very similar to the same genre games from tha
 
 # Sprites
 Here we can see all the sprites of each character of the game, first the three playable and main characters, and then the enemies to fight.
+
 ### Andy Bogard sprite sheet
+
 ![Andy Bogard sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites_Andy_Bogard.png?raw=true)
 
 ### Hwa jai sprite sheet
 
 ![Hwa jai 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%201.png?raw=true)
 ![Hwa jai 2nd sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%202.png?raw=true)
+
 ### Richard Meyer sprite sheet
 
 ![Richar Meyer 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%201.png?raw=true)
 ![Richar Meyer 2nd sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%202.png?raw=true)
 
 ### Michael Max sprite sheet
+
 ![Michael Max sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/michaelMax_SpriteSheet.png?)
+
+### Duck King
+
+![Duck King sprites](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Duck%20King.png?raw=true)
 
 # Level Art
