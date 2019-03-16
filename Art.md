@@ -12,7 +12,7 @@ Here we can see all the sprites of each character of the game, first the three p
 ### Hwa jai sprite sheet
 
 ![Hwa jai 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%201.png?raw=true)
-
+![Hwa jai 2nd sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%202.png?raw=true)
 ### Richard Meyer sprite sheet
 
 
