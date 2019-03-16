@@ -17,21 +17,21 @@ Synopsis: the player chooses a character to play a fight tournament called King 
 
 # Team members
 > ![](https://raw.githubusercontent.com/oscarroyo4/Proyecto_1_BaldosaStudios/picts-wiki/IMG20190315120333.jpg)
-* Victor Bosch
-
-  * Github account: [victorbr2](https://github.com/victorbr2/)
-
-* Carlos de Yzaguirre
- 
-  * Github account: [CarlosDYZAB](https://github.com/CarlosDYZAB/)
-
 * Pau Raurell
 
   * Github account: [pauraurell](https://github.com/pauraurell)
 
+* Victor Bosch
+
+  * Github account: [victorbr2](https://github.com/victorbr2/)
+
 * Oscar Royo
 
   * Github account: [oscarroyo4](https://github.com/oscarroyo4)
+
+* Carlos de Yzaguirre
+ 
+  * Github account: [CarlosDYZAB](https://github.com/CarlosDYZAB/)
 
 
 # Index
