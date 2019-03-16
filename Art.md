@@ -16,6 +16,10 @@ Here we can see all the sprites of each character of the game, first the three p
 
 ![Andy Bogard sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites_Andy_Bogard.png?raw=true)
 
+### Joe Higashi sprite sheet
+
+![Joe Higashi sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites%20joe%20higashi.png?raw=true)
+
 ### Hwa jai sprite sheet
 
 ![Hwa jai 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%201.png?raw=true)
