@@ -46,5 +46,8 @@ Here we can see all the sprites of each character of the game, first the three p
 
 ### Raiden sprite sheet
 
+![Raiden 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden1.png?raw=true)
+
+![Raiden 2nd sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden2.png?raw=true)
 
 # Level Art
