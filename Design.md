@@ -33,3 +33,7 @@ The gameplay mechanics are just like all the other fighting games: The player fi
 There are stages in the game featuring two-lane battles, that means that the players can change between the background row and the foreground row at any time.Meanwhile, in the Single Player Mode, you have to wait for the CPU opponent to change rows before you can switch lanes in almost every stage.
 
 After every second match and before the third round in the single player mode, the player will play a mini-game that consists in an arm wrestling match against a machine. In order to win this mini-game, the player has to tap the A button constantly and rapidly.
+
+![Arm wrestling]
+> 
+> _Arm wrestle minigame_
