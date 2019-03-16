@@ -7,11 +7,11 @@ To accomplish that task they decide to enter a martial arts tournament known as 
 # Analysis of each level
 ![Andy Bogard](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/hitboxes.png?raw=true)
 
-__ Andy Bogard's hitbox
+_Andy Bogard's hitbox_
 
 ![Joe Higashi](https://raw.githubusercontent.com/oscarroyo4/Proyecto_1_BaldosaStudios/picts-wiki/Hitbox_Joe_Higashi.png)
 
-__ Joe Higashi's hitbox
+_Joe Higashi's hitbox_ 
 
 # Gameplay
 
