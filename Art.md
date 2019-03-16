@@ -15,6 +15,7 @@ Here we can see all the sprites of each character of the game, first the three p
 ![Hwa jai 2nd sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%202.png?raw=true)
 ### Richard Meyer sprite sheet
 
+![Richar Meyer 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%201.png?raw=true)
 
 ### Michael Max sprite sheet
 ![Michael Max sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/michaelMax_SpriteSheet.png?)
