@@ -30,12 +30,12 @@ Characters
 
 |      Name      |   Character   |      Type     |      Name     |   Character   |      Type     |
 | ---------------|:-------------:| -------------:|  -------------|:-------------:| -------------:|
-|  Terry Bogard  |    ![Terry gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Terryff.gif?raw=true)           | Main character |   Duck King   |  |      Enemy    |
-|  Andy Bogard   |               | Main character|   Billy Kane  |  |      Enemy    |
-|  Joe Higashi   |     | Main character|   Raiden      | |      Enemy    |
-|  Richard Meyer | | Enemy         |   Tung Fu Rue |  |      Enemy    |
-|  Hwa Jai       |  | Enemy         |   Geese Howard| |      Boss     |
-|  Michael Max   | | Enemy         |
+|  Terry Bogard  |    ![Terry gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Terryff.gif?raw=true)           | Main character |   Duck King   |![Duck king gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Duckkingff.gif?raw=true)  |      Enemy    |
+|  Andy Bogard   |               | Main character|   Billy Kane  | ![billy kane gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Billykaneff.gif?raw=true) |      Enemy    |
+|  Joe Higashi   |  ![Joe gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Joeff.gif?raw=true)   | Main character|   Raiden      |![raiden gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Raidenff.gif?raw=true) |      Enemy    |
+|  Richard Meyer |![richard gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Richard-sprite1.gif?raw=true) | Enemy         |   Tung Fu Rue | ![tung fu rue gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Tung_faf-82.gif?raw=true) |      Enemy    |
+|  Hwa Jai       | ![Hwa gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Hwajaiff.gif?raw=true) | Enemy         |   Geese Howard| ![Geese gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Geesengbc.gif?raw=true)|      Boss     |
+|  Michael Max   |![Michael gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Michael-sprite1.gif?raw=true) | Enemy         |
 
 
 ## Colisions
