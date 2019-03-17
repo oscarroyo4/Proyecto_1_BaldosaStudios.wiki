@@ -36,6 +36,7 @@ Here we can see all the sprites of each character of the game, first the three p
 * [Joe Higashi specials](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Joe%20higashi%20specials.png)
 
 ## Non playable characters
+
 ### Hwa jai 
 
 * [Hwa jai 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%201.png)
@@ -62,7 +63,12 @@ Here we can see all the sprites of each character of the game, first the three p
 * [Duck King sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Duck%20King.png)
 
 
-### Billy Kane sprite sheet
+### Duck King 
+
+* [Tung Fu Rue sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Tung%20Fu%20Rue.png)
+
+
+### Billy Kane
 
 * [Billy Kane 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane1.png)
 
