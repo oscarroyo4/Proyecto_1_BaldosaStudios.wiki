@@ -7,6 +7,8 @@
 
 1. Timer: Time remaining to end the fight, it starts at 90 secs.
 2. Image and name of our fighter and the enemy fighter. 
+3. A red circumference represents a round won. So if you reach two of them you win the game as it is the best 
+
 #  Spritesheet of all the UI elements:
 
 
