@@ -10,7 +10,7 @@ Fatal Fury has several different levels, based on the background story, you pass
 
 Fatal Fury has seven levels with a bonus one being the boss battle against Geese Howard, the levels are the following:
 
-1. [Pao Pao cafe](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/_edit#pao-pao-cafe)
+1. [Pao Pao cafe](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#pao-pao-cafe)
 
       ![pao pao](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_1.gif?raw=true)
 
