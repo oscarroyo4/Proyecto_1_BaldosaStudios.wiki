@@ -14,65 +14,65 @@ Here we can see all the sprites of each character of the game, first the three p
 
 ### Terry Bogard
 
-[Terry 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/spritesTerryBogard.png)
+* [Terry 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/spritesTerryBogard.png)
 
 
-[Terry 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/TerryAvanzar+SaltoEstatico+Patada+Retroceder.png)
+* [Terry 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/TerryAvanzar+SaltoEstatico+Patada+Retroceder.png)
 
 
 ### Andy Bogard 
 
-[Andy Bogard sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites_Andy_Bogard.png)
+* [Andy Bogard sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites_Andy_Bogard.png)
 
 
 ### Joe Higashi 
 
-[Joe Higashi sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites%20joe%20higashi.png)
+* [Joe Higashi sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites%20joe%20higashi.png)
 
 
-[Joe Higashi specials](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Joe%20higashi%20specials.png)
+* [Joe Higashi specials](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Joe%20higashi%20specials.png)
 
 ## Non playable characters
 ### Hwa jai 
 
-[Hwa jai 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%201.png)
+* [Hwa jai 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%201.png)
 
 
-[Hwa jai 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%202.png)
+* [Hwa jai 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%202.png)
 
 
 ### Richard Meyer
 
-[Richar Meyer 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%201.png)
+* [Richar Meyer 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%201.png)
 
 
-[Richar Meyer 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%202.png)
+* [Richar Meyer 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%202.png)
 
 
 ### Michael Max 
 
-[Michael Max sprite sheets](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/michaelMax_SpriteSheet.png)
+* [Michael Max sprite sheets](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/michaelMax_SpriteSheet.png)
 
 
 ### Duck King 
 
-[Duck King sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Duck%20King.png)
+* [Duck King sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Duck%20King.png)
 
 
 ### Billy Kane sprite sheet
 
-[Billy Kane 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane1.png)
+* [Billy Kane 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane1.png)
 
 
-[Billy Kane 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane2.png)
+* [Billy Kane 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane2.png)
 
 
 ### Raiden
 
-[Raiden 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden1.png)
+* [Raiden 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden1.png)
 
 
-[Raiden 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden2.png)
+* [Raiden 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden2.png)
 
 
 # Level Art
