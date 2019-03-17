@@ -54,7 +54,7 @@ Here we can see all the sprites of each character of the game, first the three p
 # Level Art
 
 
-# Index of reference
+## Index of reference
 
 0. [Home](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Home)
 
