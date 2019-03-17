@@ -133,8 +133,23 @@ After every second match and before the third round in the single player mode, t
 > 
 > _Arm wrestle minigame_
 
+## Controls
+
+* Basic atacks
+
+  * A -> Punch
+
+  * B -> Kick
+
+  * C -> Grab
 
 
+* Basic moves
+
+  * Hold down key to block stand atacks and back + down key to block ground atacks. 
+
+  * To jump straight use up key, and + left or right key to jump to a side. 
+ 
 
 ###  Single-Player
 
