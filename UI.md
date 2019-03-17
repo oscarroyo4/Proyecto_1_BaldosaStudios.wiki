@@ -1,5 +1,5 @@
  # Workflow of menus: 
-><img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/img%202.jpg?" width="300" height="200">
+><img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/hqdefault.png?" width="300" height="200">
 # HUD Analysis:
 
 #  Spritesheet of all the UI elements:
