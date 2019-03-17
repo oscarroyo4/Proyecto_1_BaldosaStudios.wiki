@@ -1,10 +1,9 @@
-
-
 # References
 
 These are the links we have used to collect the necessary information to make the wiki.
 
-###  General Analysis Data 
+
+##  General Analysis Data 
 
 * [Fatal Fury Wiki](https://snk.fandom.com/wiki/Fatal_Fury:_King_of_Fighters)
 
@@ -16,13 +15,20 @@ These are the links we have used to collect the necessary information to make th
 
 * [Neo-Geo Technical profile](https://en.wikipedia.org/wiki/Neo_Geo_(system)#Specifications)
 
-###  Extraction of hitboxes
+
+##  Extraction of hitboxes
 
 * [Hitbox info and extraction of them](https://github.com/TASVideos/mame-rr/wiki/Hitboxes)
 
 * [Emulator for resources](http://tasvideos.org/EmulatorResources/Fbarr.html)
 
-## Index of reference
+
+## Other references
+
+*[Some sprites](https://www.spriters-resource.com/neo_geo_ngcd/fatalfurykingoffighters/)
+
+
+###  Index of reference
 
 0. [Home](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Home)
 
