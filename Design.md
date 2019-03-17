@@ -53,27 +53,27 @@ Next stage brings us to sound beach, in this arena, we will fight Michael Max a 
 
 ###  Howard arena
 
-Howard arena is a Chinese restaurant owned by Geese and inside we will find Tung Fu Rue a wise and calm old man, that has a further ace up its sleeve that will surprise everyone that irritates him
+Howard arena is a Chinese restaurant owned by Geese and inside we will find Tung Fu Rue a wise and calm old man, that has a further ace up its sleeve that will surprise everyone that irritates him.
 
 ###  The west subway
 
-
+Duck King is going to be waiting us in this location, he will use his breakdance martial arts to try and stop us from our commitment.
 
 ###  Happy park
 
-
+Happy park an area famous for its upbeat nightlife, and Hwa Jai is going to be our opponent, and with his Muay Thai technique the combat between him and us, will entertain the people around the area.
 
 ###  Dream amusement park
 
-
+The fight on this scenario takes place in a theme park, and Raiden is going to make the things hard for us, with his pro wrestler fighting style will destroy us if we don't fight with caution.
 
 ###  South town village
 
-
+The gathering point in the final round right at the end of the bridge connecting South Town with the Geese Tower, our destiny. Here Billy Kane and his staff will try to stop us from reaching our final stage.
 
 ###  Geese building
 
-
+Finally our journey finalises, and Geese Howard, our worst enemy, after all the things we have made to get to this place, are we going to be able to beat Geese and get our revenge?   
 
 ## Characters
 
