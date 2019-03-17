@@ -8,6 +8,7 @@
 1. Timer: Time remaining to end the fight, it starts at 90 secs.
 2. Image and name of our fighter and the enemy fighter. 
 3. A red circumference represents a round won. So if you reach two of them you win the game as it is a two-out-of-three match.
+4. The yellow bar represents the life bar, so at the start of the match it will be all yellow and when you take damage, the damage porcion will change to grey. Above the life bar, we find the total amount of points that you get by hitting the enemy fighter.
 
 #  Spritesheet of all the UI elements:
 
