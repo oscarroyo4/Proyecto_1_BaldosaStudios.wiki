@@ -1,9 +1,10 @@
 In this section of the project you will find a brief analisys of the game art mood [Mood analisis](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Art#mood-analysis) along with the sprite sheets of the in game characters [Sprites](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Art#sprites) and the level art of the game [Level Art](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Art#level-art).
 # Mood analysis
-### Game Cover
-<img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/cover neogeo.jpg" width="310" height="400"><img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/cover por detras.jpg" width="310" height="400">
 
 Fatal Fury's graphic appearance is very similar to the same genre games from that year, like Street Fighter II or Art of Fighting. In Fatal Fury we can find the typical arcade fight game pipxel art graphics, which are a little bit limited, but we have to take into account that Fatal fury was made in 1991 and that was the highest quality that consoles at the moment could support.
+
+### Game Cover
+<img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/cover neogeo.jpg" width="310" height="400"><img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/cover por detras.jpg" width="310" height="400">
 
 <img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Garou-earlyconcepts.jpg" width="300" height="300">
 
