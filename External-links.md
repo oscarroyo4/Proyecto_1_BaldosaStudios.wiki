@@ -14,8 +14,10 @@ These are the links we have used to collect the necessary information to make th
 * [Fatal Fury tech info](http://www.progettoemma.net/gioco.php?game=fatfury1)
 
 * [Neo-Geo technical profile 1](https://en.wikipedia.org/wiki/Neo_Geo_(system)#Specifications)
+
 * [Neo-Geo technical profile 2](https://www.culturaneogeo.com/memory)
 
+* [Neo-Geo framerate](https://wiki.neogeodev.org/index.php?title=Framerate)
 
 ##  Extraction of hitboxes
 
