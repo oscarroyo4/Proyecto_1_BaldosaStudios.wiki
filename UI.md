@@ -1,8 +1,14 @@
  # Workflow of menus: 
-><img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/hqdefault.png?" width="420" height="300">
+
+
 # HUD Analysis:
 
+><img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/hqdefault.png?" width="420" height="300">
+
+1. Timer: Time remaining to end the fight, it starts at 90 secs.
+2. Image and name of our fighter and the enemy fighter. 
 #  Spritesheet of all the UI elements:
+
 
 ## Index of reference
 
