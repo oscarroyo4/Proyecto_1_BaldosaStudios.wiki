@@ -120,7 +120,7 @@ We have extracted the colisions of the characters of Fatal Fury, using a method 
 
 ### Gamemodes
 
-Fatal Fury three different gamemodes, [Single-Player](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#single-player) (against CPU), [Multiplayer](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#multiplayer) (two players against CPU), and the most innovative one, the [PvP](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#pvp) (player vs player).
+Fatal Fury has three different gamemodes, [Single-Player](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#single-player) (against CPU), [Multiplayer](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#multiplayer) (two players against CPU), and the most innovative one, the [PvP](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#pvp) (player vs player).
 
 
 The gameplay mechanics are just like all the other fighting games: The player fights against their opponent in best two-out-of-three matches. In Fatal Fury there are three attack buttons: punch, kick and throw, but then each of the playable characters (Terry, Andy and Joe) have special and unique techniques that can be done by inputting specific commands using combinations at the same time with the joystick and buttons.
