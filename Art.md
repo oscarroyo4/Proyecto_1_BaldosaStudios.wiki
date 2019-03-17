@@ -93,6 +93,42 @@ Here we can see all the sprites of each character of the game, first the three p
 
 # Level Art
 
+Fatal Fury has several different levels, based on the background story, you pass through different stages that are related to the tournament in which the main characters participate.
+
+Fatal Fury has seven levels with a bonus one being the boss battle against Geese Howard, the levels are the following:
+
+1. [Pao Pao cafe](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#pao-pao-cafe)
+
+      ![pao pao](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_1.gif?raw=true)
+
+2. [Sound beach](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#sound-beach)
+
+      ![sound beach](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_2.gif?raw=true)
+
+3. [Howard arena](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#howard-arena)
+
+      ![howard arena](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_3.gif?raw=true)
+
+4. [The west subway](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#the-west-subway)
+
+      ![subway](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_4.gif?raw=true)
+
+5. [Happy park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#happy-park)
+
+      ![Happy park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_5.gif?raw=true)
+
+6. [Dream amusement park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design#dream-amusement-park)
+
+      ![amusement park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_6.gif?raw=true)
+
+7. [South town village](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#south-town-village)
+
+      ![south town](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_7.gif?raw=true)
+
+8. [Geese building](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#geese-building)
+
+      ![Geese](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_8.gif?raw=true)
+
 
 ## Index of reference
 
