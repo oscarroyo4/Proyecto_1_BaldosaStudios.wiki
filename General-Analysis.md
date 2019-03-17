@@ -1,11 +1,11 @@
 # Genere 
 
-Fatal fury king of fighters, is basically an action game, specifically positioned in the fighting/versus category, based on the typical games of this genre, the player competes against an opponent and he has to beat him using the different attack buttons, also it has the option to play different game modes as single player, you play against the CPU, player versus player, two players fight against each other and a game mode that allows two players to fight against the CPU, these game modes will be explained more detailed in the design part of the game analysis.
+Fatal Fury: King of Fighters, is basically an action game, specifically positioned in the fighting/versus category, based on the typical games of this genre, the player competes against an opponent and he has to beat him using the different attack buttons, also it has the option to play different game modes as single player, you play against the CPU, player versus player, two players fight against each other and a game mode that allows two players to fight against the CPU, these game modes will be explained more detailed in the design part of the game analysis.
 
 # Similar games
 
-Fatal Fury (SNK) was released in the same year as Street fighter II (Capcom). These two games were based on the same similar mechanics, this made them very similar and related between them, other games such as mortal combat, Tekken, were released a few years later, this made them allow to introduce new types of game mechanics, and animations shuch as fatalities, due to the progress of the technology.
-Although Fatal fury was a great game, Street fighter made more repercussion and was more played, the reason for this, was that the graphics and animations were better for Capcom's release, but the biggest difference was that Fatal Fury had only three playable characters against the eight fighters that Street fighter allowed you to play, that made a poor replay value for Fatal Fury.
+Fatal Fury (SNK) was released in the same year as Street Fighter II (Capcom). These two games were based on the same similar mechanics, this made them very similar and related between them, other games such as mortal combat, Tekken, were released a few years later, this made them allow to introduce new types of game mechanics, and animations shuch as fatalities, due to the progress of the technology.
+Although Fatal Fury was a great game, Street fighter made more repercussion and was more played, the reason for this, was that the graphics and animations were better for Capcom's release, but the biggest difference was that Fatal Fury had only three playable characters against the eight fighters that Street fighter allowed you to play, that made a poor replay value for Fatal Fury.
 
 
 # Market positioning
@@ -20,12 +20,24 @@ Fatal Fury was first released in the arcades in 1991, but a few months later was
 
 ## Hardware
 
+### CPU
+The CPU compounds of the Neo-Geo are a Motorolla 68000 (@12 Mhz) processor with a Zilog Z80 @4 MHz coprocessor dedicated to do sound tasks. 
 
-Main CPU: 68000 (@12 Mhz) 
+### RAM
+Neo-Geo uses 214 Kb of RAM:
+  * 64 Kb from the Motorolla 6800 (main processor)
+  * 84 Kb from the VRAM (RAM dedicated to make video tasks such as process colors and sprites)
+  * 2 Kb from the Zilog Z80 (sound)
+  * 64 kb from the NVRAM (dedicated to save data when the system is turned  off)
 
-Sound CPU: Z80 (@4 Mhz) 
+### Sound
+The Neo-Geo's sound chip is the Yamaha YM261, and provides 15 sound channels to the system
 
-Sound Chips: YM2610 (@8 Mhz) 
+### Storage
+Neo-Geo was the first console that had a memory card. This card is a 68-pin with a storage of 2 Kb. The card was made by JEIDA 
+
+
+
 
 
 # History of the game 
