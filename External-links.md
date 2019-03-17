@@ -32,7 +32,7 @@ These are the links we have used to collect the necessary information to make th
 
 * [JBGelsenorJ](https://github.com/JBGelsenorJ/Proyecto1-Citm/wiki)
 
-* [Invicta Studios](https://github.com/nurialp12/INVICTA-Project1/wiki)
+* [Invicta Studios](https://github.com/nurialp12/INVICTA_Project1/wiki)
 
 * [RandomCali studio](https://github.com/NIKANIS/PROJECT-I-/wiki)
 
