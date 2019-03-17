@@ -14,31 +14,31 @@ Fatal Fury has seven levels with a bonus one being the boss battle against Geese
 
       ![pao pao](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_1.gif?raw=true)
 
-2. [Sound beach](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/_edit#sound-beach)
+2. [Sound beach](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#sound-beach)
 
       ![sound beach](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_2.gif?raw=true)
 
-3. [Howard arena](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/_edit#howard-arena)
+3. [Howard arena](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#howard-arena)
 
       ![howard arena](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_3.gif?raw=true)
 
-4. [The west subway](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/_edit#the-west-subway)
+4. [The west subway](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#the-west-subway)
 
       ![subway](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_4.gif?raw=true)
 
-5. [Happy park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/_edit#happy-park)
+5. [Happy park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#happy-park)
 
       ![Happy park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_5.gif?raw=true)
 
-6. [Dream amusement park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/_edit#dream-amusement-park)
+6. [Dream amusement park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/dream-amusement-park)
 
       ![amusement park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_6.gif?raw=true)
 
-7. [South town village](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/_edit#south-town-village)
+7. [South town village](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#south-town-village)
 
       ![south town](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_7.gif?raw=true)
 
-8. [Geese building](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/_edit#geese-building)
+8. [Geese building](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#geese-building)
 
       ![Geese](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_8.gif?raw=true)
 
