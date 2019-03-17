@@ -75,7 +75,7 @@ Here we can see all the sprites of each character of the game, first the three p
 * [Raiden 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden2.png)
 
 
-##### Boss Geese Howard
+### Boss Geese Howard
 
 * [Gesse Howard 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/GeeseHoward1.png)
 
