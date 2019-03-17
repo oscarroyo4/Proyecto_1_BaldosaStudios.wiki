@@ -99,35 +99,43 @@ Fatal Fury has seven levels with a bonus one being the boss battle against Geese
 
 1. [Pao Pao cafe](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#pao-pao-cafe)
 
-
+   * [Pao Pao Cafe tileset](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/gifs/Pao%20Pao%20cafe)
 
 2. [Sound beach](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#sound-beach)
 
-   
+   * [Sound Beach tileset](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/gifs/SoundBeach)
 
 3. [Howard arena](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#howard-arena)
 
- 
+   * [Howard arena tileset](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/gifs/Tung%20Fu%20Fondo)
 
 4. [The west subway](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#the-west-subway)
 
-    
+    * [The west subway tileset](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/gifs/Subway%20Map)
 
 5. [Happy park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#happy-park)
 
-     
+    * [Happy park Day tileset](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/gifs/Dia)
+
+
+    * [Happy park Night tileset](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/gifs/Noche)
+
 
 6. [Dream amusement park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design#dream-amusement-park)
 
-      
+    * [Dream amusement park Day tileset](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/gifs/Day%20Map)
+
+
+    * [Dream amusement park Day tileset](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/gifs/Night%20Map)
+
 
 7. [South town village](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#south-town-village)
 
-
+    * [South town village tileset](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/gifs/Billy%20Kane%20Map)
 
 8. [Geese building](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#geese-building)
 
-    
+    [Geese Building tileset](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/gifs/Geese%20Howard%20Map)
 
 
 ## Index of reference
