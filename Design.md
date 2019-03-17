@@ -30,7 +30,7 @@ Characters
 
 |      Name      |   Character   |      Type     |      Name     |   Character   |      Type     |
 | ---------------|:-------------:| -------------:|  -------------|:-------------:| -------------:|
-|  Terry Bogard  |               | Main character|   Duck King   |  |      Enemy    |
+|  Terry Bogard  |    ![Terry gif](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Terryff.gif?raw=true)           | Main character |   Duck King   |  |      Enemy    |
 |  Andy Bogard   |               | Main character|   Billy Kane  |  |      Enemy    |
 |  Joe Higashi   |     | Main character|   Raiden      | |      Enemy    |
 |  Richard Meyer | | Enemy         |   Tung Fu Rue |  |      Enemy    |
