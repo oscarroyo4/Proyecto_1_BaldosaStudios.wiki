@@ -34,7 +34,7 @@ These are the links we have used to collect the necessary information to make th
 
 * [Some sprites](https://www.spriters-resource.com/neo_geo_ngcd/fatalfurykingoffighters/)
 
-##### Special thanks to the other groups that made this project along us, here are their github pages:
+##### Special thanks to the other groups that made this project along us and helped with different tasks, here are their github pages:
 
 * [JBGelsenorJ](https://github.com/JBGelsenorJ/Proyecto1-Citm/wiki)
 
