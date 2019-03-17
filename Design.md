@@ -42,38 +42,36 @@ Fatal Fury has seven levels with a bonus one being the boss battle against Geese
 
       ![Geese](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_8.gif?raw=true)
 
-## Pao Pao cafe
 
-This is the first scenario in which our main characters are going to confront Richard Meyer a capoeira master.
+### Pao Pao cafe
 
+This is the first scenario in which our main characters are going to confront Richard Meyer a Capoeira master.
 
+###  Sound beach
 
+Next stage brings us to sound beach, in this arena, we will fight Michael Max a heavy weight boxer champion.
 
-## Sound beach
+###  Howard arena
 
+Howard arena is a Chinese restaurant owned by Geese and inside we will find Tung Fu Rue a wise and calm old man, that has a further ace up its sleeve that will surprise everyone that irritates him
 
-
-## Howard arena
-
-
-
-## The west subway
+###  The west subway
 
 
 
-## Happy park
+###  Happy park
 
 
 
-## Dream amusement park
+###  Dream amusement park
 
 
 
-## South town village
+###  South town village
 
 
 
-## Geese building
+###  Geese building
 
 
 
