@@ -25,7 +25,7 @@ These are the links we have used to collect the necessary information to make th
 
 ## Other references
 
-*[Some sprites](https://www.spriters-resource.com/neo_geo_ngcd/fatalfurykingoffighters/)
+* [Some sprites](https://www.spriters-resource.com/neo_geo_ngcd/fatalfurykingoffighters/)
 
 
 ###  Index of reference
