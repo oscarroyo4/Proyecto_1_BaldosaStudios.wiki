@@ -21,7 +21,7 @@ These are the links we have used to collect the necessary information to make th
 
 * [Neo-Geo colours](https://wiki.neogeodev.org/index.php?title=Palettes)
 
-*[Yie Ar Kung-Fu wiki](https://en.wikipedia.org/wiki/Yie_Ar_Kung-Fu)
+* [Yie Ar Kung-Fu wiki](https://en.wikipedia.org/wiki/Yie_Ar_Kung-Fu)
 
 ##  Extraction of hitboxes
 
