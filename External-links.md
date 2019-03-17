@@ -28,6 +28,14 @@ These are the links we have used to collect the necessary information to make th
 *[Some sprites](https://www.spriters-resource.com/neo_geo_ngcd/fatalfurykingoffighters/)
 
 
+
+
+
+
+
+
+
+
 ###  Index of reference
 
 0. [Home](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Home)
