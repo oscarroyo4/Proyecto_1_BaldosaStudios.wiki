@@ -1,6 +1,3 @@
- # Workflow of menus: 
-
-
 # HUD Analysis:
 
 ><img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/hqdefault.png?" width="420" height="300">
