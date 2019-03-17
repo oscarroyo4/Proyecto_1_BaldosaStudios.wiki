@@ -19,6 +19,10 @@ These are the links we have used to collect the necessary information to make th
 
 * [Neo-Geo framerate](https://wiki.neogeodev.org/index.php?title=Framerate)
 
+* [Neo-Geo colours](https://wiki.neogeodev.org/index.php?title=Palettes)
+
+*[Yie Ar Kung-Fu wiki](https://en.wikipedia.org/wiki/Yie_Ar_Kung-Fu)
+
 ##  Extraction of hitboxes
 
 * [Hitbox info and extraction of them](https://github.com/TASVideos/mame-rr/wiki/Hitboxes)
