@@ -42,7 +42,7 @@ Neo-Geo was the first console that had a memory card. This card is a 68-pin with
 
 # History of the game 
 
-Fatal fury was designed by Takashi Nishiyama, the former creator of the original Street Fighter (1987). The game was developped by Takara and published by SNK. First of all it was released for arcade machines (Nov. 1991). The Neo Geo version was released on December 20th in 1991 and the SNES, in April 1992.
+Fatal fury was designed by Takashi Nishiyama, the former creator of the original Street Fighter (1987). The game was developped by Takara and published by SNK. First of all it was released for arcade machines (Nov. 1991). The Neo Geo version was released on December 20th in 1991, and the SNES version five month later, in April 1992.
 
 ## Index of reference
 
