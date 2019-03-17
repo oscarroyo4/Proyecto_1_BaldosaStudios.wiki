@@ -21,3 +21,19 @@ These are the links we have used to collect the necessary information to make th
 * [Hitbox info and extraction of them](https://github.com/TASVideos/mame-rr/wiki/Hitboxes)
 
 * [Emulator for resources](http://tasvideos.org/EmulatorResources/Fbarr.html)
+
+## Index of reference
+
+0. [Home](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Home)
+
+1. [General Analysis](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/General-Analysis)
+
+2. [Design](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design)
+
+3. [UI](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/UI)
+
+4. [Audio](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Audio)
+
+5. [Art](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Art)
+
+6. [External links](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/External-links)
