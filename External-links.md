@@ -28,6 +28,13 @@ These are the links we have used to collect the necessary information to make th
 
 * [Some sprites](https://www.spriters-resource.com/neo_geo_ngcd/fatalfurykingoffighters/)
 
+##### Special thanks to the other groups that made this project along us, here are their github pages:
+
+* [JBGelsenorJ](https://github.com/JBGelsenorJ/Proyecto1-Citm/wiki)
+
+* [Invicta Studios](https://github.com/nurialp12/INVICTA-Project1/wiki)
+
+* [RandomCali studio](https://github.com/NIKANIS/PROJECT-I-/wiki)
 
 ###  Index of reference
 
