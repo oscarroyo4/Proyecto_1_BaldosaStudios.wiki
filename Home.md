@@ -48,3 +48,6 @@ Synopsis: the player chooses a character to play a fight tournament called King 
 5. [Art](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Art)
 
 6. [External links](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/External-links)
+
+
+[Audio](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/Audio/FX%5BWAV%5D/FX/FX_Bonus.wav?raw=true)
