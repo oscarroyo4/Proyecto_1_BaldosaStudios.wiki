@@ -131,14 +131,18 @@ After every second match and before the third round in the single player mode, t
 
 Fatal Fury three different gamemodes, [Single-Player](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#single-player) (against CPU), [Multiplayer](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#multiplayer) (two players against CPU), and the most innovative one, the [PvP](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#pvp) (player vs player).
 
+
 ###  Single-Player
 
+Single-Player mode consists about fighting several opponents following a storyline, with its beginning and its end, pretty interesting game mode, that challenges the user with several peaks of difficulty that will make the player learn about his mistakes to try and get into the final phase.
 
 ###  Multiplayer
 
+Multiplayer brings us to the same gameplay that offers the Single-Player mode, but with an add-on that lets in two players to join and beat the same storyline of the previous game mode.
 
 ###  PvP
 
+The mode that make's this game shine, PvP mode offers what almost all of the players want, a competitive mode to challenge another player and try to beat him, this was the most entertaining game mode, because made the game to get in the competitive level, in which everyone tried to master the game to be the best. 
 
 ## Index of reference
 
