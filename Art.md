@@ -10,7 +10,7 @@ Here we can see all the sprites of each character of the game, first the three p
 
 ### Terry Bogard sprite sheet
 
-![Terry 1st sprites](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/spritesTerryBogard.png?raw=true)
+[Terry 1st sprites](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/spritesTerryBogard.png)
 ![Terry 2nd sprites](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/TerryAvanzar+SaltoEstatico+Patada+Retroceder.png?raw=true)
 
 ### Andy Bogard sprite sheet
