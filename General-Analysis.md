@@ -30,6 +30,8 @@ Sound Chips: YM2610 (@8 Mhz)
 
 # History of the game 
 
+Fatal fury was designed by Takashi Nishiyama, the former creator of the original Street Fighter (1987). The game was developped by Takara and published by SNK. the Neo Geo version (and first of all) was released on December 20th in 1991 and the SNES, in April 1992.
+
 ## Index of reference
 
 0. [Home](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Home)
