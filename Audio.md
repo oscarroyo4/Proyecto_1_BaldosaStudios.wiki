@@ -1,6 +1,5 @@
 # Music
-> (https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/audio/MUSIC[OGG]/Fatal Fury King Of Fighters - Geese Appearance.ogg?raw=true)
-
+> (https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/audio/MUSIC[OGG]
 # FX
 
 
