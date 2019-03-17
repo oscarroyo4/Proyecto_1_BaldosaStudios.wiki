@@ -5,7 +5,7 @@ Fatal Fury's graphic appearance is very similar to the same genre games from tha
 
 ### Game Cover
 <img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/cover neogeo.jpg" width="310" height="400"><img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/cover por detras.jpg" width="310" height="400">
-
+### Concept Art
 <img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Garou-earlyconcepts.jpg" width="300" height="300">
 
 # Sprites
