@@ -1,6 +1,15 @@
 # Music
-[Geese Howard appearance]
+
+*  [Music of the game](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/Audio/MUSIC%5BOGG%5D)
+
+
 # FX
+
+*  [FX sounds](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/Audio/FX%5BWAV%5D/FX)
+
+*  [FX Unknow Sounds](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/Audio/FX%5BWAV%5D/Unknow%20Sounds)
+
+*  [Voices](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/tree/Audio/FX%5BWAV%5D/Voice)
 
 
 
