@@ -89,8 +89,10 @@ Howard arena is a Chinese restaurant owned by Geese and inside we will find Tung
 
 ## Colisions
 
+We have extracted the colisions of the characters of Fatal Fury, using a method that was made by a group of people, in the external links page we mentioned them by putting their Github page where they explain it.
+
 ### Playable characters
->
+
 > ![Andy Bogard](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/hitboxes.png?raw=true)
 > 
 > _Andy Bogard's hitbox_
