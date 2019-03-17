@@ -5,6 +5,41 @@ In Fatal Fury we have three main characters (the only three playable characters)
 To accomplish that task they decide to enter a martial arts tournament known as "King of Fighters", located in the fictional city South Town in America and sponsored by the crime boss Geese Howard, the man who killed Terry and Andy's father. In conclusion, the Fatal Fury story sums up, in three martial artists that joined a tournament to kill the murderer of their father and avenge him.
 
 # Analysis of each level
+
+Fatal Fury has several different levels, based on the background story, you pass through different stages that are related to the tournament in which the main characters participate.
+
+Fatal Fury has seven levels with a bonus one being the boss battle against Geese Howard, the levels are the following:
+
+1. [Pao Pao cafe]
+
+2. [Sound beach]
+
+3. [Howard arena]
+
+4. [The west subway]
+
+5. [Happy park]
+
+6. [Dream amusement park]
+
+7. [South town village]
+
+8. [Geese building]
+
+Characters
+
+|      Name      |   Character   |      Type     |      Name     |   Character   |      Type     |
+| ---------------|:-------------:| -------------:|  -------------|:-------------:| -------------:|
+|  Terry Bogard  |               | Main character|   Duck King   |  |      Enemy    |
+|  Andy Bogard   |               | Main character|   Billy Kane  |  |      Enemy    |
+|  Joe Higashi   |     | Main character|   Raiden      | |      Enemy    |
+|  Richard Meyer | | Enemy         |   Tung Fu Rue |  |      Enemy    |
+|  Hwa Jai       |  | Enemy         |   Geese Howard| |      Boss     |
+|  Michael Max   | | Enemy         |
+
+
+## Colisions
+
 ### Playable characters
 >
 > ![Andy Bogard](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/hitboxes.png?raw=true)
