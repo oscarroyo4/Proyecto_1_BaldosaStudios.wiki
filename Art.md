@@ -8,49 +8,72 @@ Fatal Fury's graphic appearance is very similar to the same genre games from tha
 # Sprites
 Here we can see all the sprites of each character of the game, first the three playable and main characters, and then the enemies to fight.
 
-### Terry Bogard sprite sheet
 
-[Terry 1st sprites](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/spritesTerryBogard.png)
-![Terry 2nd sprites](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/TerryAvanzar+SaltoEstatico+Patada+Retroceder.png?raw=true)
+## Main characters
 
-### Andy Bogard sprite sheet
 
-![Andy Bogard sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites_Andy_Bogard.png?raw=true)
+### Terry Bogard
 
-### Joe Higashi sprite sheet
+[Terry 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/spritesTerryBogard.png)
 
-![Joe Higashi sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites%20joe%20higashi.png?raw=true)
-![Joe Higashi specials](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Joe%20higashi%20specials.png?raw=true)
 
-### Hwa jai sprite sheet
+[Terry 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/TerryAvanzar+SaltoEstatico+Patada+Retroceder.png)
 
-![Hwa jai 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%201.png?raw=true)
-![Hwa jai 2nd sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%202.png?raw=true)
 
-### Richard Meyer sprite sheet
+### Andy Bogard 
 
-![Richar Meyer 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%201.png?raw=true)
-![Richar Meyer 2nd sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%202.png?raw=true)
+[Andy Bogard sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites_Andy_Bogard.png)
 
-### Michael Max sprite sheet
 
-![Michael Max sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/michaelMax_SpriteSheet.png?)
+### Joe Higashi 
 
-### Duck King sprite sheet
+[Joe Higashi sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Sprites%20joe%20higashi.png)
 
-![Duck King sprites](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Duck%20King.png?raw=true)
+
+[Joe Higashi specials](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Joe%20higashi%20specials.png)
+
+## Non playable characters
+### Hwa jai 
+
+[Hwa jai 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%201.png)
+
+
+[Hwa jai 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Hwa%20Jai%202.png)
+
+
+### Richard Meyer
+
+[Richar Meyer 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%201.png)
+
+
+[Richar Meyer 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Richard%20Meyer%202.png)
+
+
+### Michael Max 
+
+[Michael Max sprite sheets](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/michaelMax_SpriteSheet.png)
+
+
+### Duck King 
+
+[Duck King sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Duck%20King.png)
+
 
 ### Billy Kane sprite sheet
 
-![Billy Kane 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane1.png?raw=true)
+[Billy Kane 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane1.png)
 
-![Billy Kane 2nd sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane2.png?raw=true)
 
-### Raiden sprite sheet
+[Billy Kane 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/BillyKane2.png)
 
-![Raiden 1st sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden1.png?raw=true)
 
-![Raiden 2nd sprite](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden2.png?raw=true)
+### Raiden
+
+[Raiden 1st sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden1.png)
+
+
+[Raiden 2nd sprite sheet](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Rayden2.png)
+
 
 # Level Art
 
