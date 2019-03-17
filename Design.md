@@ -26,7 +26,7 @@ Fatal Fury has seven levels with a bonus one being the boss battle against Geese
 
 8. [Geese building]
 
-Characters
+## Characters
 
 |      Name      |   Character   |      Type     |      Name     |   Character   |      Type     |
 | ---------------|:-------------:| -------------:|  -------------|:-------------:| -------------:|
