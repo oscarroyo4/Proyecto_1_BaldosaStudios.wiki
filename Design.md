@@ -30,7 +30,7 @@ Fatal Fury has seven levels with a bonus one being the boss battle against Geese
 
       ![Happy park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_5.gif?raw=true)
 
-6. [Dream amusement park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/dream-amusement-park)
+6. [Dream amusement park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design#dream-amusement-park)
 
       ![amusement park](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_6.gif?raw=true)
 
