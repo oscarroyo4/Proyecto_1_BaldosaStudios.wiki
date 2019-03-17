@@ -1,4 +1,4 @@
-# Genere 
+# Gender
 
 Fatal Fury: King of Fighters, is basically an action game, specifically positioned in the fighting/versus category, based on the games of this genre, the player competes against an opponent and he has to beat him using the different attack buttons. Also, this game has the option to play different game modes: single player (you play against the CPU) or two players (two players fight against each other or fight against the CPU). These game modes will be explained more detailed in the design part of the game analysis.
 
