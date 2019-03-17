@@ -3,7 +3,7 @@ In this section of the project you will find a brief analisys of the game art mo
 ### Game Cover
 <img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/cover neogeo.jpg" width="310" height="400"><img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/cover por detras.jpg" width="310" height="400">
 
-Fatal Fury's graphic appearance is very similar to the same genre games from that year, like Street Fighter II or Art of Fighting. In Fatal Fury we can find the typical arcade fight game graphics, which are a little bit limited, but we have to take into account that it is a game from 1991 and that was the best that consoles could support.
+Fatal Fury's graphic appearance is very similar to the same genre games from that year, like Street Fighter II or Art of Fighting. In Fatal Fury we can find the typical arcade fight game pipxel art graphics, which are a little bit limited, but we have to take into account that Fatal fury was made in 1991 and that was the highest quality that consoles at the moment could support.
 
 <img src="https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/picts-wiki/Garou-earlyconcepts.jpg" width="300" height="300">
 
