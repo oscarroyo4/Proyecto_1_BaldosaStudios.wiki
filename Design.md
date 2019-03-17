@@ -26,6 +26,42 @@ Fatal Fury has seven levels with a bonus one being the boss battle against Geese
 
 8. [Geese building]
 
+
+## Pao Pao cafe
+
+This is the first scenario in which our main characters are going to confront Richard Meyer a capoeira master.
+
+![pao pao cafe](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/blob/gifs/Ff_1.gif?raw=true)
+
+
+## Sound beach
+
+
+
+## Howard arena
+
+
+
+## The west subway
+
+
+
+## Happy park
+
+
+
+## Dream amusement park
+
+
+
+## South town village
+
+
+
+## Geese building
+
+
+
 ## Characters
 
 |      Name      |   Character   |      Type     |      Name     |   Character   |      Type     |
