@@ -93,9 +93,7 @@ Here we can see all the sprites of each character of the game, first the three p
 
 # Level Art
 
-Fatal Fury has several different levels, based on the background story, you pass through different stages that are related to the tournament in which the main characters participate.
-
-Fatal Fury has seven levels with a bonus one being the boss battle against Geese Howard, the levels are the following:
+Here are all the maps of Fatal Fury with a brief description, and it's tileset.
 
 1. [Pao Pao cafe](https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki/Design/#pao-pao-cafe)
 
